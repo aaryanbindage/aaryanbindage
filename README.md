@@ -1,7 +1,7 @@
 ### Hi, I'm aaryanbindage 👋
 
 I build developer tools, add-ons for Claude, games, and interactive learning sites.
-**All projects: https://aaryanbindage.github.io/** · Everything is open source under the MIT license.
+**All projects: https://aaryanbindage.github.io/** · Projects are open source under the MIT license, except [Tessera](https://github.com/aaryanbindage/tessera), which is source-available with all rights reserved.
 
 | Project | What it is |
 |---|---|
